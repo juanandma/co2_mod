@@ -4179,6 +4179,12 @@
 		(uuid "a808eb92-6243-43f8-a8d6-c3d9ad66fedf")
 	)
 	(junction
+		(at 157.48 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0aa865e-9c46-4d35-b937-ae615ebf6a27")
+	)
+	(junction
 		(at 140.97 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4197,7 +4203,7 @@
 		(uuid "c6ff620e-e6d7-4592-af72-23b8f183400c")
 	)
 	(junction
-		(at 156.21 115.57)
+		(at 157.48 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f229e03c-546c-4726-91cf-a8cf592f4d76")
@@ -4341,16 +4347,6 @@
 			(type default)
 		)
 		(uuid "217b7b27-6b14-424e-97dd-98eed0e87aa0")
-	)
-	(wire
-		(pts
-			(xy 55.88 41.91) (xy 55.88 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "223859a7-680d-4a66-97a6-3047df72e53e")
 	)
 	(wire
 		(pts
@@ -4624,13 +4620,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 115.57) (xy 157.48 115.57)
+			(xy 55.88 41.91) (xy 55.88 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4f97c320-c2a5-4e83-943c-649c8e8e6b75")
+		(uuid "4f82da8c-1696-4873-af27-816f478b80c4")
 	)
 	(wire
 		(pts
@@ -4704,6 +4700,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 127) (xy 157.48 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d133f56-208d-4030-a342-f304f209e2f7")
+	)
+	(wire
+		(pts
 			(xy 142.24 95.25) (xy 144.78 95.25)
 		)
 		(stroke
@@ -4714,7 +4720,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 115.57) (xy 156.21 115.57)
+			(xy 154.94 115.57) (xy 157.48 115.57)
 		)
 		(stroke
 			(width 0)
@@ -5134,7 +5140,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 115.57) (xy 156.21 121.92)
+			(xy 157.48 115.57) (xy 157.48 127)
 		)
 		(stroke
 			(width 0)
@@ -5154,13 +5160,13 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 44.45) (xy 49.53 62.23)
+			(xy 49.53 44.45) (xy 49.53 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ac66d085-d08e-416c-b2b3-51ab6bb9c2e2")
+		(uuid "b08966c2-2448-4a2a-a388-20fec0366506")
 	)
 	(wire
 		(pts
@@ -5254,7 +5260,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 106.68) (xy 81.28 106.68)
+			(xy 63.5 106.68) (xy 73.66 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5562,16 +5568,6 @@
 		)
 		(uuid "fb0dba42-a289-4400-9fc4-1800420e2fb6")
 	)
-	(wire
-		(pts
-			(xy 81.28 106.68) (xy 81.28 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffeae060-985c-49b9-bfae-816eade57ebd")
-	)
 	(global_label "VBUS"
 		(shape input)
 		(at 66.04 91.44 180)
@@ -5598,7 +5594,7 @@
 	)
 	(global_label "BATT_DIV"
 		(shape input)
-		(at 156.21 121.92 270)
+		(at 157.48 129.54 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5608,7 +5604,7 @@
 		)
 		(uuid "5c5cbdc8-5a31-4267-bfff-83e3683548c4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.21 133.0506 90)
+			(at 157.48 140.6706 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5937,7 +5933,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal"
 			(at 44.45 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6313,6 +6309,84 @@
 		)
 	)
 	(symbol
+		(lib_name "GND_5")
+		(lib_id "power:GND")
+		(at 165.1 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b65489f-c81f-4e51-b002-9ec20b4188a1")
+		(property "Reference" "#PWR016"
+			(at 165.1 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec939946-25d2-49bc-8f70-128572aa612d")
+		)
+		(instances
+			(project "CH32V003_CO2_Sensor"
+				(path "/e1e86754-2ccf-4aa4-b734-9e69a8147d15"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 198.12 34.29 0)
 		(unit 1)
@@ -6542,6 +6616,87 @@
 			(project "CH32V003_CO2_Sensor"
 				(path "/e1e86754-2ccf-4aa4-b734-9e69a8147d15"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 55.88 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33f25d05-e04c-4a6f-bbe5-0d9dc82bc20e")
+		(property "Reference" "R11"
+			(at 58.42 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 58.42 57.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 54.102 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e67d8be2-35d2-4195-8205-9dcb7521bb9f")
+		)
+		(pin "2"
+			(uuid "3e22f5a9-bd2d-4892-99ba-772456dcf2f5")
+		)
+		(instances
+			(project "CH32V003_CO2_Sensor"
+				(path "/e1e86754-2ccf-4aa4-b734-9e69a8147d15"
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -7200,7 +7355,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 107.95 34.925 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7211,7 +7366,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 103.1748 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7883,6 +8038,87 @@
 			(project "CH32V003_CO2_Sensor"
 				(path "/e1e86754-2ccf-4aa4-b734-9e69a8147d15"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 49.53 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89c86a05-5fb8-429d-8ec1-b78fc5cf9f7b")
+		(property "Reference" "R12"
+			(at 52.07 57.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 52.07 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 47.752 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 49.53 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "749d3943-40eb-47f4-9d8d-630548a33a15")
+		)
+		(pin "2"
+			(uuid "d953dca2-8099-45d4-b147-321194b23f2d")
+		)
+		(instances
+			(project "CH32V003_CO2_Sensor"
+				(path "/e1e86754-2ccf-4aa4-b734-9e69a8147d15"
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -9214,7 +9450,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 81.28 102.87 90)
+		(at 73.66 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9225,7 +9461,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc2454f2-4ff2-40a8-9411-43edf3533cca")
 		(property "Reference" "#PWR014"
-			(at 87.63 102.87 0)
+			(at 80.01 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9236,7 +9472,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 85.09 102.8699 90)
+			(at 77.47 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9247,7 +9483,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 102.87 0)
+			(at 73.66 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9258,7 +9494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 102.87 0)
+			(at 73.66 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9269,7 +9505,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 81.28 102.87 0)
+			(at 73.66 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9534,6 +9770,97 @@
 			(project "CH32V003_CO2_Sensor"
 				(path "/e1e86754-2ccf-4aa4-b734-9e69a8147d15"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 161.29 127 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d65369da-be6a-4a48-84de-693c570dbe99")
+		(property "Reference" "C11"
+			(at 161.29 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 161.29 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 165.1 127.9652 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 161.29 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C19666"
+			(at 161.29 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb667c20-1182-4030-aa35-ed227421dfd8")
+		)
+		(pin "2"
+			(uuid "48d9982b-9df9-424b-ae3b-020e798d8304")
+		)
+		(instances
+			(project "CH32V003_CO2_Sensor"
+				(path "/e1e86754-2ccf-4aa4-b734-9e69a8147d15"
+					(reference "C11")
 					(unit 1)
 				)
 			)
