@@ -12,40 +12,40 @@ P  NNAMEM0004 Net-(CH32V3-PD1{slash}SCL0)
 P  NNAMEM0005 Net-(CH32V3-PD2)                                                  
 P  NNAMEM0006 Net-(CH32V3-PD3)                                                  
 P  NNAMEM0007 Net-(LiPo1-Pin_1)                                                 
-P  NNAMEM0008 Net-(SCD40-SCL)                                                   
-P  NNAMEM0009 Net-(SCD40-SDA)                                                   
-P  NNAMEM000A Net-(TP4057-PROG)                                                 
-P  NNAMEM000B unconnected-(CH32V3-PA1{slash}OSCI-Pad5)                          
-P  NNAMEM000C unconnected-(CH32V3-PA2{slash}OSCO-Pad6)                          
-P  NNAMEM000D unconnected-(CH32V3-PC0-Pad10)                                    
-P  NNAMEM000E unconnected-(CH32V3-PC5-Pad15)                                    
-P  NNAMEM000F unconnected-(CH32V3-PC6-Pad16)                                    
-P  NNAMEM000G unconnected-(CH32V3-PC7-Pad17)                                    
-P  NNAMEM000H unconnected-(CH32V3-PD0{slash}SDA0-Pad8)                          
-P  NNAMEM000I unconnected-(CH32V3-PD5-Pad2)                                     
-P  NNAMEM000J unconnected-(CH32V3-PD6-Pad3)                                     
-P  NNAMEM000K unconnected-(CH32V3-PD7-Pad4)                                     
-P  NNAMEM000L unconnected-(LDO1-NC-Pad4)                                        
-P  NNAMEM000M unconnected-(SCD40-DNC-Pad1)                                      
-P  NNAMEM000N unconnected-(SCD40-DNC-Pad11)                                     
-P  NNAMEM000O unconnected-(SCD40-DNC-Pad12)                                     
-P  NNAMEM000P unconnected-(SCD40-DNC-Pad13)                                     
-P  NNAMEM000Q unconnected-(SCD40-DNC-Pad14)                                     
-P  NNAMEM000R unconnected-(SCD40-DNC-Pad15)                                     
-P  NNAMEM000S unconnected-(SCD40-DNC-Pad16)                                     
-P  NNAMEM000T unconnected-(SCD40-DNC-Pad17)                                     
-P  NNAMEM000U unconnected-(SCD40-DNC-Pad18)                                     
-P  NNAMEM000V unconnected-(SCD40-DNC-Pad2)                                      
-P  NNAMEM000W unconnected-(SCD40-DNC-Pad3)                                      
-P  NNAMEM000X unconnected-(SCD40-DNC-Pad4)                                      
-P  NNAMEM000Y unconnected-(SCD40-DNC-Pad5)                                      
-P  NNAMEM000Z unconnected-(SCD40-DNC-Pad8)                                      
-P  NNAMEM0010 unconnected-(SW1-C-Pad3)                                          
+P  NNAMEM0008 Net-(TP4057-PROG)                                                 
+P  NNAMEM0009 unconnected-(CH32V3-PA1{slash}OSCI-Pad5)                          
+P  NNAMEM000A unconnected-(CH32V3-PA2{slash}OSCO-Pad6)                          
+P  NNAMEM000B unconnected-(CH32V3-PC0-Pad10)                                    
+P  NNAMEM000C unconnected-(CH32V3-PC5-Pad15)                                    
+P  NNAMEM000D unconnected-(CH32V3-PC6-Pad16)                                    
+P  NNAMEM000E unconnected-(CH32V3-PC7-Pad17)                                    
+P  NNAMEM000F unconnected-(CH32V3-PD0{slash}SDA0-Pad8)                          
+P  NNAMEM000G unconnected-(CH32V3-PD5-Pad2)                                     
+P  NNAMEM000H unconnected-(CH32V3-PD6-Pad3)                                     
+P  NNAMEM000I unconnected-(CH32V3-PD7-Pad4)                                     
+P  NNAMEM000J unconnected-(LDO1-NC-Pad4)                                        
+P  NNAMEM000K unconnected-(SCD40-DNC-Pad1)                                      
+P  NNAMEM000L unconnected-(SCD40-DNC-Pad11)                                     
+P  NNAMEM000M unconnected-(SCD40-DNC-Pad12)                                     
+P  NNAMEM000N unconnected-(SCD40-DNC-Pad13)                                     
+P  NNAMEM000O unconnected-(SCD40-DNC-Pad14)                                     
+P  NNAMEM000P unconnected-(SCD40-DNC-Pad15)                                     
+P  NNAMEM000Q unconnected-(SCD40-DNC-Pad16)                                     
+P  NNAMEM000R unconnected-(SCD40-DNC-Pad17)                                     
+P  NNAMEM000S unconnected-(SCD40-DNC-Pad18)                                     
+P  NNAMEM000T unconnected-(SCD40-DNC-Pad2)                                      
+P  NNAMEM000U unconnected-(SCD40-DNC-Pad3)                                      
+P  NNAMEM000V unconnected-(SCD40-DNC-Pad4)                                      
+P  NNAMEM000W unconnected-(SCD40-DNC-Pad5)                                      
+P  NNAMEM000X unconnected-(SCD40-DNC-Pad8)                                      
+P  NNAMEM000Y unconnected-(SW1-C-Pad3)                                          
 327+3V3             C8    -2          A01X+065892Y-038504X0394Y0571R000 S2      
 327+3V3             C5    -1          A01X+064020Y-029341X0354Y0374R090 S2      
 327+3V3             SCD40 -7          A01X+066492Y-034366X0335Y0748R180 S2      
 327+3V3             SCD40 -19         A01X+066492Y-037634X0335Y0748R180 S2      
+327+3V3             R11   -1          A01X+064329Y-032268X0315Y0374R000 S2      
 327+3V3             C7    -1          A01X+066492Y-038504X0354Y0374R000 S2      
+327+3V3             R12   -1          A01X+064335Y-031272X0315Y0374R000 S2      
 317+3V3             OLED1 -2    D0300PA00X+062724Y-021906X0600Y0000R270 S0      
 327+3V3             C6    -2          A01X+066496Y-033346X0354Y0374R090 S2      
 327+3V3             CH32V3-9          A01X+064719Y-029341X0581Y0157R000 S2      
@@ -59,8 +59,7 @@ P  NNAMEM0010 unconnected-(SW1-C-Pad3)
 327BATT_DIV         R9    -1          A01X+064358Y-026711X0315Y0374R270 S2      
 327BATT_DIV         C11   -1          A01X+063984Y-027478X0354Y0374R090 S2      
 327BATT_DIV         CH32V3-1          A01X+064719Y-027293X0581Y0157R000 S2      
-317GND              VIA        MD0157PA00X+062305Y-026083X0315Y0000R000 S3      
-317GND              VIA        MD0157PA00X+059543Y-025520X0315Y0000R000 S3      
+317GND              VIA        MD0157PA00X+060684Y-028155X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+059531Y-022201X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+065881Y-026545X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+057921Y-030980X0315Y0000R000 S3      
@@ -96,13 +95,14 @@ P  NNAMEM0010 unconnected-(SW1-C-Pad3)
 317GND              VIA        MD0157PA00X+060780Y-030760X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+064358Y-025659X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+064144Y-028829X0315Y0000R000 S3      
+317GND              VIA        MD0157PA00X+062305Y-026083X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+064620Y-030333X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+061782Y-023488X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+066496Y-032352X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+064453Y-029951X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+066024Y-027717X0315Y0000R000 S3      
-317GND              VIA        MD0157PA00X+060475Y-028136X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+066251Y-026946X0315Y0000R000 S3      
+317GND              VIA        MD0157PA00X+059543Y-025520X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+065377Y-031551X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+057925Y-033406X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+062894Y-030772X0315Y0000R000 S3      
@@ -110,12 +110,6 @@ P  NNAMEM0010 unconnected-(SW1-C-Pad3)
 317GND              VIA        MD0157PA00X+058000Y-038819X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+065827Y-031457X0315Y0000R000 S3      
 317GND              VIA        MD0157PA00X+068583Y-033138X0315Y0000R000 S3      
-327GND              J1    -A12        A01X+060082Y-024366X0315Y0472R270 S2      
-327GND              J1    -B12        A01X+060082Y-022201X0315Y0472R090 S2      
-317GND              J1    -SH   D0236PA00X+060050Y-021583X0433Y0669R090 S0      
-317GND              J1    -SH   D0236PA00X+058554Y-021583X0433Y0669R090 S0      
-317GND              J1    -SH   D0236PA00X+060050Y-024984X0433Y0669R090 S0      
-317GND              J1    -SH   D0236PA00X+058554Y-024984X0433Y0669R090 S0      
 327GND              R4    -2          A01X+066271Y-030465X0315Y0374R180 S2      
 327GND              TP4057-2          A01X+060984Y-027549X0522Y0236R270 S2      
 327GND              C9    -1          A01X+060189Y-030626X0354Y0374R090 S2      
@@ -139,18 +133,26 @@ P  NNAMEM0010 unconnected-(SW1-C-Pad3)
 327GND              C4    -2          A01X+062283Y-028071X0354Y0374R090 S2      
 327GND              LDO1  -2          A01X+060950Y-031756X0522Y0236R000 S2      
 327GND              C3    -2          A01X+062530Y-030781X0354Y0374R270 S2      
+327GND              J1    -A12        A01X+060082Y-024366X0315Y0472R270 S2      
+327GND              J1    -B12        A01X+060082Y-022201X0315Y0472R090 S2      
+317GND              J1    -SH   D0236PA00X+060050Y-021583X0433Y0669R090 S0      
+317GND              J1    -SH   D0236PA00X+058554Y-021583X0433Y0669R090 S0      
+317GND              J1    -SH   D0236PA00X+060050Y-024984X0433Y0669R090 S0      
+317GND              J1    -SH   D0236PA00X+058554Y-024984X0433Y0669R090 S0      
 327GND              C10   -2          A01X+061236Y-030752X0354Y0374R180 S2      
 327GND              R1    -2          A01X+058000Y-034500X0315Y0374R270 S2      
 317GND              PROG1 -1    D0394PA00X+067866Y-023402X0669Y0669R270 S0      
 327GND              LiPo1 -2          A04X+059535Y-026476X0394Y1378R180 S1      
 317M0000            VIA        MD0157PA00X+064992Y-030205X0315Y0000R000 S3      
-327M0000            R12   -2          A01X+064878Y-032581X0315Y0374R270 S2      
+327M0000            SCD40 -10         A01X+065016Y-034366X0335Y0748R180 S2      
+327M0000            R12   -2          A01X+064984Y-031272X0315Y0374R000 S2      
 317M0000            OLED1 -4    D0300PA00X+064724Y-021906X0600Y0000R270 S0      
 327M0000            CH32V3-11         A01X+066973Y-029596X0581Y0157R000 S2      
 317M0001            VIA        MD0157PA00X+065512Y-031921X0315Y0000R000 S3      
 317M0001            VIA        MD0157PA00X+065550Y-026331X0315Y0000R000 S3      
 317M0001            VIA        MD0157PA00X+065500Y-024846X0315Y0000R000 S3      
-327M0001            R11   -2          A01X+065512Y-032581X0315Y0374R270 S2      
+327M0001            SCD40 -9          A01X+065508Y-034366X0335Y0748R180 S2      
+327M0001            R11   -2          A01X+064978Y-032268X0315Y0374R000 S2      
 317M0001            OLED1 -3    D0300PA00X+063724Y-021906X0600Y0000R270 S0      
 327M0001            CH32V3-12         A01X+066973Y-029341X0581Y0157R000 S2      
 327M0002            D2    -2          A01X+068326Y-031457X0344Y0374R000 S2      
@@ -175,38 +177,34 @@ P  NNAMEM0010 unconnected-(SW1-C-Pad3)
 327M0007            SW1   -1          A01X+059256Y-030051X0276Y0591R090 S2      
 327M0007            C4    -1          A01X+062283Y-027461X0354Y0374R090 S2      
 327M0007            LiPo1 -1          A04X+060323Y-026476X0394Y1378R180 S1      
-327M0008            SCD40 -9          A01X+065508Y-034366X0335Y0748R180 S2      
-327M0008            R11   -1          A01X+065512Y-033230X0315Y0374R270 S2      
-327M0009            SCD40 -10         A01X+065016Y-034366X0335Y0748R180 S2      
-327M0009            R12   -1          A01X+064878Y-033230X0315Y0374R270 S2      
-327M000A            TP4057-6          A01X+060610Y-026654X0522Y0236R270 S2      
-327M000A            R2    -2          A01X+059685Y-027402X0315Y0374R270 S2      
-327M000B            CH32V3-5          A01X+064719Y-028317X0581Y0157R000 S2      
-327M000C            CH32V3-6          A01X+064719Y-028573X0581Y0157R000 S2      
-327M000D            CH32V3-10         A01X+064719Y-029596X0581Y0157R000 S2      
-327M000E            CH32V3-15         A01X+066973Y-028573X0581Y0157R000 S2      
-327M000F            CH32V3-16         A01X+066973Y-028317X0581Y0157R000 S2      
-327M000G            CH32V3-17         A01X+066973Y-028061X0581Y0157R000 S2      
-327M000H            CH32V3-8          A01X+064719Y-029085X0581Y0157R000 S2      
-327M000I            CH32V3-2          A01X+064719Y-027549X0581Y0157R000 S2      
-327M000J            CH32V3-3          A01X+064719Y-027805X0581Y0157R000 S2      
-327M000K            CH32V3-4          A01X+064719Y-028061X0581Y0157R000 S2      
-327M000L            LDO1  -4          A01X+061845Y-032130X0522Y0236R000 S2      
-327M000M            SCD40 -1          A01X+067634Y-036984X0748Y0335R180 S2      
-327M000N            SCD40 -11         A01X+064366Y-035016X0748Y0335R180 S2      
-327M000O            SCD40 -12         A01X+064366Y-035508X0748Y0335R180 S2      
-327M000P            SCD40 -13         A01X+064366Y-036000X0748Y0335R180 S2      
-327M000Q            SCD40 -14         A01X+064366Y-036492X0748Y0335R180 S2      
-327M000R            SCD40 -15         A01X+064366Y-036984X0748Y0335R180 S2      
-327M000S            SCD40 -16         A01X+065016Y-037634X0335Y0748R180 S2      
-327M000T            SCD40 -17         A01X+065508Y-037634X0335Y0748R180 S2      
-327M000U            SCD40 -18         A01X+066000Y-037634X0335Y0748R180 S2      
-327M000V            SCD40 -2          A01X+067634Y-036492X0748Y0335R180 S2      
-327M000W            SCD40 -3          A01X+067634Y-036000X0748Y0335R180 S2      
-327M000X            SCD40 -4          A01X+067634Y-035508X0748Y0335R180 S2      
-327M000Y            SCD40 -5          A01X+067634Y-035016X0748Y0335R180 S2      
-327M000Z            SCD40 -8          A01X+066000Y-034366X0335Y0748R180 S2      
-327M0010            SW1   -3          A01X+059256Y-031823X0276Y0591R090 S2      
+327M0008            TP4057-6          A01X+060610Y-026654X0522Y0236R270 S2      
+327M0008            R2    -2          A01X+059685Y-027402X0315Y0374R270 S2      
+327M0009            CH32V3-5          A01X+064719Y-028317X0581Y0157R000 S2      
+327M000A            CH32V3-6          A01X+064719Y-028573X0581Y0157R000 S2      
+327M000B            CH32V3-10         A01X+064719Y-029596X0581Y0157R000 S2      
+327M000C            CH32V3-15         A01X+066973Y-028573X0581Y0157R000 S2      
+327M000D            CH32V3-16         A01X+066973Y-028317X0581Y0157R000 S2      
+327M000E            CH32V3-17         A01X+066973Y-028061X0581Y0157R000 S2      
+327M000F            CH32V3-8          A01X+064719Y-029085X0581Y0157R000 S2      
+327M000G            CH32V3-2          A01X+064719Y-027549X0581Y0157R000 S2      
+327M000H            CH32V3-3          A01X+064719Y-027805X0581Y0157R000 S2      
+327M000I            CH32V3-4          A01X+064719Y-028061X0581Y0157R000 S2      
+327M000J            LDO1  -4          A01X+061845Y-032130X0522Y0236R000 S2      
+327M000K            SCD40 -1          A01X+067634Y-036984X0748Y0335R180 S2      
+327M000L            SCD40 -11         A01X+064366Y-035016X0748Y0335R180 S2      
+327M000M            SCD40 -12         A01X+064366Y-035508X0748Y0335R180 S2      
+327M000N            SCD40 -13         A01X+064366Y-036000X0748Y0335R180 S2      
+327M000O            SCD40 -14         A01X+064366Y-036492X0748Y0335R180 S2      
+327M000P            SCD40 -15         A01X+064366Y-036984X0748Y0335R180 S2      
+327M000Q            SCD40 -16         A01X+065016Y-037634X0335Y0748R180 S2      
+327M000R            SCD40 -17         A01X+065508Y-037634X0335Y0748R180 S2      
+327M000S            SCD40 -18         A01X+066000Y-037634X0335Y0748R180 S2      
+327M000T            SCD40 -2          A01X+067634Y-036492X0748Y0335R180 S2      
+327M000U            SCD40 -3          A01X+067634Y-036000X0748Y0335R180 S2      
+327M000V            SCD40 -4          A01X+067634Y-035508X0748Y0335R180 S2      
+327M000W            SCD40 -5          A01X+067634Y-035016X0748Y0335R180 S2      
+327M000X            SCD40 -8          A01X+066000Y-034366X0335Y0748R180 S2      
+327M000Y            SW1   -3          A01X+059256Y-031823X0276Y0591R090 S2      
 327N/C              SW1        M      A01X+059000Y-029500X0394Y0315R090 S2      
 327N/C              SW1        M      A01X+058130Y-029500X0394Y0315R090 S2      
 367N/C              SW1        MD0354UA00X+058563Y-030346X0354Y0000R090 S0      
@@ -226,10 +224,10 @@ P  NNAMEM0010 unconnected-(SW1-C-Pad3)
 327NET-(D3-K)       D3    -1          A01X+058735Y-028465X0344Y0374R180 S2      
 327NET-(D4-K)       D4    -1          A01X+058730Y-027677X0344Y0374R180 S2      
 327NET-(D4-K)       TP4057-5          A01X+060984Y-026654X0522Y0236R270 S2      
-327NET-(J1-CC1)     J1    -A5         A01X+060082Y-023087X0276Y0472R090 S2      
 327NET-(J1-CC1)     R6    -1          A01X+060874Y-023087X0281Y0252R000 S2      
-327NET-(J1-CC2)     J1    -B5         A01X+060082Y-023480X0276Y0472R270 S2      
+327NET-(J1-CC1)     J1    -A5         A01X+060082Y-023087X0276Y0472R090 S2      
 327NET-(J1-CC2)     R10   -1          A01X+060867Y-023488X0281Y0252R000 S2      
+327NET-(J1-CC2)     J1    -B5         A01X+060082Y-023480X0276Y0472R270 S2      
 327NET-(LDO1-EN)    C9    -2          A01X+060189Y-031236X0354Y0374R090 S2      
 327NET-(LDO1-EN)    R8    -1          A01X+061201Y-032760X0315Y0374R000 S2      
 327NET-(LDO1-EN)    SW1   -2          A01X+059256Y-031232X0276Y0591R090 S2      
@@ -241,9 +239,9 @@ P  NNAMEM0010 unconnected-(SW1-C-Pad3)
 327NET-(R3-PAD1)    R3    -1          A01X+058000Y-037650X0315Y0374R270 S2      
 327NET-(R3-PAD1)    SW3   -2          A01X+059134Y-037500X0571Y0394R000 S2      
 327NET-(R3-PAD1)    SW3   -2          A01X+061161Y-037500X0571Y0394R000 S2      
-327VBUS             J1    -A9         A01X+060082Y-023882X0299Y0472R270 S2      
-327VBUS             J1    -B9         A01X+060082Y-022685X0299Y0472R090 S2      
 327VBUS             R7    -1          A01X+058750Y-026929X0315Y0374R180 S2      
 327VBUS             TP4057-4          A01X+061358Y-026654X0522Y0236R270 S2      
 327VBUS             C2    -1          A01X+061000Y-024000X0354Y0374R090 S2      
+327VBUS             J1    -A9         A01X+060082Y-023882X0299Y0472R270 S2      
+327VBUS             J1    -B9         A01X+060082Y-022685X0299Y0472R090 S2      
 999                                                                             
