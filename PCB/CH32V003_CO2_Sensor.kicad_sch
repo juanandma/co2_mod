@@ -9904,7 +9904,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "100nF"
 			(at 161.29 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)

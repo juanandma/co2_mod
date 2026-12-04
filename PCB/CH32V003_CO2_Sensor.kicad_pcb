@@ -6201,7 +6201,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "6681eb59-467a-4671-9425-81c7d8824da4")
