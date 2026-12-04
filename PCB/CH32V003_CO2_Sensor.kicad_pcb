@@ -6246,7 +6246,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C19666"
+		(property "LCSC Part" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8761,7 +8761,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2927027"
+		(property "LCSC Part" "C283540"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
